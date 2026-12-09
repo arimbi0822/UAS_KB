@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- CornGuard Semantic Colors -->
+    <color name="corn_primary">#2E7D32</color>
+    <color name="corn_primary_dark">#1B5E20</color>
+    <color name="corn_good">#2E7D32</color>
+    <color name="corn_good_bg">#E8F5E9</color>
+    <color name="corn_defect">#C62828</color>
+    <color name="corn_defect_bg">#FFEBEE</color>
+    <color name="corn_warning">#E65100</color>
+    <color name="corn_warning_bg">#FFF3E0</color>
+    <color name="corn_surface">#F8FAF8</color>
+    <color name="corn_card_stroke">#DCE3DC</color>
+    <color name="corn_text_primary">#1B1F1B</color>
+    <color name="corn_text_secondary">#556055</color>
+</resources>

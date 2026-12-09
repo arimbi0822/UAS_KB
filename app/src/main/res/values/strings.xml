@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">CornGuard</string>
+    <string name="app_subtitle">Deteksi Kualitas Biji Jagung Offline (YOLOv8n)</string>
+
+    <!-- Banner Status Model -->
+    <string name="model_missing_title">Model TFLite Tidak Ditemukan</string>
+    <string name="model_missing_body">Letakkan model hasil export di app/src/main/assets/%1$s untuk mengaktifkan deteksi offline. Lihat ml/README.md untuk panduan training dan export.</string>
+    <string name="model_error_title">Gagal Memuat Model</string>
+    <string name="model_ready_badge">Model Siap (Offline)</string>
+
+    <!-- Kontrol Kamera & Galeri -->
+    <string name="btn_capture">Ambil Foto</string>
+    <string name="btn_gallery">Galeri</string>
+    <string name="btn_live_camera">Kamera Langsung</string>
+    <string name="btn_grant_camera">Izinkan Kamera</string>
+    <string name="camera_permission_denied_msg">Izin kamera ditolak. Berikan izin kamera untuk foto langsung, atau gunakan Galeri untuk menganalisis gambar.</string>
+    <string name="camera_init_failed">Gagal membuka pratinjau CameraX. Gunakan Galeri untuk memilih gambar.</string>
+    <string name="analyzing_image">Menganalisis biji jagung…</string>
+
+    <!-- Kontrol Deteksi -->
+    <string name="controls_title">Pengaturan Deteksi</string>
+    <string name="switch_tiling_label">Mode Tiling 2x2 (Biji Kecil)</string>
+    <string name="switch_tiling_hint">Membagi foto menjadi 5 area tumpang-tindih untuk tuangan padat</string>
+    <string name="confidence_label">Ambang Keyakinan (Confidence): %1$d%%</string>
+
+    <!-- Kartu Ringkasan -->
+    <string name="summary_title">Ringkasan Hasil Saat Ini</string>
+    <string name="label_good">Layak</string>
+    <string name="label_defect">Tidak Layak</string>
+    <string name="label_box_good">Layak</string>
+    <string name="label_box_defect">Tidak Layak</string>
+    <string name="label_total">Total</string>
+    <string name="label_good_percent">Layak %%</string>
+    <string name="status_feasible">LAYAK (Batch Memenuhi Syarat)</string>
+    <string name="status_not_feasible">TIDAK LAYAK</string>
+    <string name="status_no_result">Ambil foto atau pilih dari galeri untuk memeriksa</string>
+    <string name="metrics_format">Waktu proses: %1$d ms (%2$d kali)</string>
+    <string name="metrics_format_tiled">Waktu proses: %1$d ms (%2$d tile, 2x2)</string>
+    <string name="btn_add_to_batch">Tambah ke Batch</string>
+
+    <!-- Akumulator Batch Multi-Tuang -->
+    <string name="batch_title">Sesi Batch Multi-Tuang</string>
+    <string name="batch_subtitle">Kelayakan Kumulatif (≥ 80,0%% Layak)</string>
+    <string name="batch_pours_count">Tuangan: %1$d</string>
+    <string name="batch_totals_format">Layak: %1$d  •  Tidak Layak: %2$d  •  %3$.1f%%</string>
+    <string name="batch_empty_hint">Belum ada tuangan ditambahkan. Analisis gambar lalu tekan \"Tambah ke Batch\".</string>
+    <string name="btn_reset_batch">Reset Batch</string>
+    <string name="pour_item_title">Tuangan #%1$d</string>
+    <string name="pour_item_counts">Layak: %1$d  •  Tidak Layak: %2$d  •  Total: %3$d</string>
+    <string name="pour_added_msg">Tuangan #%1$d ditambahkan ke batch</string>
+    <string name="image_decode_error">Gagal membaca gambar yang dipilih.</string>
+    <string name="capture_error">Gagal mengambil foto: %1$s</string>
+</resources>

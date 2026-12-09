@@ -1,0 +1,14 @@
+# CornGuard (uaskb) — 2-Class Corn Kernel Quality Dataset Configuration
+# Matches Android CornClass enum:
+#   0 -> Good (Layak)
+#   1 -> Defect (Tidak Layak)
+
+path: D:/ZOYA ARIMBI_POLINEMA/PML 3C/uaskb/ml/dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 2
+names:
+  0: Good
+  1: Defect

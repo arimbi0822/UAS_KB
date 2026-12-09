@@ -1,0 +1,14 @@
+# Offline YOLOv8n Training & TFLite Export Dependencies
+# Install inside a Python 3.10+ virtual environment:
+#   python -m venv .venv
+#   pip install -r ml/requirements.txt
+
+ultralytics>=8.3.0,<8.4.0
+torch>=2.1.0
+torchvision>=0.16.0
+tensorflow>=2.15.0,<2.19.0
+onnx>=1.15.0,<1.18.0
+onnx2tf>=1.22.0,<1.27.0
+onnxslim>=0.1.32
+sng4onnx>=1.0.1
+onnx_graphsurgeon>=0.5.2
