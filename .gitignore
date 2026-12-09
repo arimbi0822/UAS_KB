@@ -15,13 +15,8 @@
 .cxx
 local.properties
 
-# Python / ML virtual environment, datasets, and training artifacts
+# Python virtual environment & bytecode cache (environment-specific)
 .venv/
 __pycache__/
 *.pyc
-ml/dataset/
-ml/Corn Kernel.v6i.yolov11/
-ml/runs/
-*.pt
-*.onnx
 .agents/

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 9
+names: ['Corpos Estranhos', 'Danificado', 'Inteiro', 'Nao Canjicado', 'Nao Degerminado', 'Padrao', 'Pelicula', 'Ponto Preto', 'Trincado']
+
+roboflow:
+  workspace: vcasadei
+  project: corn-kernel-c1wwa
+  version: 6
+  license: MIT
+  url: https://universe.roboflow.com/vcasadei/corn-kernel-c1wwa/dataset/6
