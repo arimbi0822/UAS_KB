@@ -1,6 +1,7 @@
 path: D:/ZOYA ARIMBI_POLINEMA/PML 3C/uaskb/ml/dataset_lokal
 train: images/train
 val: images/val
+test: images/test
 
 nc: 2
 names:

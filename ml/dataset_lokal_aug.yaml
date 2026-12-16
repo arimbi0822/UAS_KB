@@ -1,0 +1,9 @@
+path: D:/ZOYA ARIMBI_POLINEMA/PML 3C/uaskb/ml/dataset_lokal_aug
+train: images/train
+val: images/val
+test: images/test
+
+nc: 2
+names:
+  0: Good
+  1: Defect
