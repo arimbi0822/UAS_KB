@@ -25,9 +25,11 @@ object BitmapUtils {
             val boundsOptions = BitmapFactory.Options().apply {
                 inJustDecodeBounds = true
             }
-            contentResolver.openInputStream(uri)?.use { stream ->
+            val openedBounds = contentResolver.openInputStream(uri)?.use { stream ->
                 BitmapFactory.decodeStream(stream, null, boundsOptions)
-            } ?: return null
+                true
+            } ?: false
+            if (!openedBounds) return null
 
             val rawWidth = boundsOptions.outWidth
             val rawHeight = boundsOptions.outHeight
@@ -42,12 +44,16 @@ object BitmapUtils {
                 BitmapFactory.decodeStream(stream, null, decodeOptions)
             } ?: return null
 
-            val orientation = contentResolver.openInputStream(uri)?.use { stream ->
-                ExifInterface(stream).getAttributeInt(
-                    ExifInterface.TAG_ORIENTATION,
-                    ExifInterface.ORIENTATION_NORMAL
-                )
-            } ?: ExifInterface.ORIENTATION_NORMAL
+            val orientation = try {
+                contentResolver.openInputStream(uri)?.use { stream ->
+                    ExifInterface(stream).getAttributeInt(
+                        ExifInterface.TAG_ORIENTATION,
+                        ExifInterface.ORIENTATION_NORMAL
+                    )
+                } ?: ExifInterface.ORIENTATION_NORMAL
+            } catch (_: Exception) {
+                ExifInterface.ORIENTATION_NORMAL
+            }
 
             val rotated = applyExifOrientation(decoded, orientation)
             downscaleIfNeeded(rotated, maxEdgePx)
