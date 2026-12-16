@@ -30,7 +30,7 @@
     <string name="label_box_good">Layak</string>
     <string name="label_box_defect">Tidak Layak</string>
     <string name="label_total">Total</string>
-    <string name="label_good_percent">Layak %%</string>
+    <string name="label_good_percent">Layak %</string>
     <string name="status_feasible">LAYAK (Batch Memenuhi Syarat)</string>
     <string name="status_not_feasible">TIDAK LAYAK</string>
     <string name="status_no_result">Ambil foto atau pilih dari galeri untuk memeriksa</string>
@@ -40,7 +40,7 @@
 
     <!-- Akumulator Batch Multi-Tuang -->
     <string name="batch_title">Sesi Batch Multi-Tuang</string>
-    <string name="batch_subtitle">Kelayakan Kumulatif (≥ 80,0%% Layak)</string>
+    <string name="batch_subtitle">Kelayakan Kumulatif (≥ 80,0% Layak)</string>
     <string name="batch_pours_count">Tuangan: %1$d</string>
     <string name="batch_totals_format">Layak: %1$d  •  Tidak Layak: %2$d  •  %3$.1f%%</string>
     <string name="batch_empty_hint">Belum ada tuangan ditambahkan. Analisis gambar lalu tekan \"Tambah ke Batch\".</string>

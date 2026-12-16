@@ -84,6 +84,13 @@ class DetectionOverlayView @JvmOverloads constructor(
         val offsetX = (width - drawnWidth) / 2f
         val offsetY = (height - drawnHeight) / 2f
 
+        val isDense = detections.size > 15
+        boxPaint.strokeWidth = (if (isDense) 1.75f else 2.5f) * density
+        labelTextPaint.textSize = TypedValue.applyDimension(
+            TypedValue.COMPLEX_UNIT_SP,
+            if (isDense) 7.5f else 10f,
+            resources.displayMetrics
+        )
         val fm = labelTextPaint.fontMetrics
         val textHeight = fm.descent - fm.ascent
 
@@ -104,11 +111,16 @@ class DetectionOverlayView @JvmOverloads constructor(
             canvas.drawRoundRect(boxRect, cornerRadiusPx, cornerRadiusPx, boxPaint)
 
             val pct = (det.confidence * 100f).roundToInt().coerceIn(0, 100)
-            val classLabel = when (det.cornClass) {
-                CornClass.GOOD -> context.getString(R.string.label_box_good)
-                CornClass.DEFECT -> context.getString(R.string.label_box_defect)
+            val label = if (isDense) {
+                val shortCode = if (det.cornClass == CornClass.GOOD) "L" else "TL"
+                "$shortCode $pct%"
+            } else {
+                val classLabel = when (det.cornClass) {
+                    CornClass.GOOD -> context.getString(R.string.label_box_good)
+                    CornClass.DEFECT -> context.getString(R.string.label_box_defect)
+                }
+                "$classLabel $pct%"
             }
-            val label = "$classLabel $pct%"
             val textWidth = labelTextPaint.measureText(label)
 
             val pillWidth = textWidth + 2f * pillPadHPx
